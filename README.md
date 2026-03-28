@@ -9,8 +9,6 @@ https://demo.testfire.net/
 ## Tools Used
 - OWASP ZAP
 - Nmap
-- Browser DevTools
-
 ## Vulnerabilities Found
 - SQL Injection
 - Cross Site Scripting (XSS)
